@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+/npm-debug.log*
+.npm/
+
+# Testing
+/coverage
+/instrumented
+
+# Production
+/build
+/dist
+/tmp
+
+# Environment files
+.env
+.env.local
+
+# Debugging and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+/node_modules/.bin/
+.eslintcache
+/test/mocha.opts
+.nyc_output/
+/bower_components/
+
+# System Files
+.DS_Store
+Thumbs.db
